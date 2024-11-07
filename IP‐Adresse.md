@@ -7,7 +7,7 @@ Die IP-Adresse befindet sich auf dem Network Layer (dritte Schicht) des OSI-Mode
 **Netzwerkanteil:** Identifiziert das Netzwerk, zu dem die IP-Adresse gehört.<br>
 **Hostanteil:** Identifiziert das spezifische Gerät innerhalb dieses Netzwerks.
 
-**private IP-Bereiche:**
+**private IP-Bereiche:**<br>
 172.16.0.0 – 172.31.255.255.<br>
 10.0.0.0 – 10.255.255.255<br>
 192.168.0.0 – 192.168.255.255<br>
