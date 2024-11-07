@@ -1,5 +1,5 @@
 Eine MAC-Adresse (Media Access Control) ist eine einzigartige Adresse die jedem Netzwerkgerät (z.B.: Computer, Drucker) zugewiesen wird das mit einem Netzwerk verbunden ist.
-Sie ist hexadezimal, 6 bytes
+Sie ist hexadezimal, 6 bytes, befindet sich im 2. Layer (Data Link Layer (Sicherungsschicht) des OSI-Modells)
 
 Sie ist in zwei Hauptteile unterteilt:
 
