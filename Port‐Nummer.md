@@ -1,4 +1,4 @@
-Eine Port-Nummer ist eine numerische Kennung, die verwendet wird, um bestimmte Anwendungen oder Dienste auf einem Gerät innerhalb eines Netzwerks anzusprechen. Sie hilft dabei, die ankommenden Daten an die richtige Anwendung oder den richtigen Dienst auf einem Server oder einem Computer weiterzuleiten.
+Eine Port-Nummer ist eine numerische Kennung, die verwendet wird, um bestimmte Anwendungen oder Dienste auf einem Gerät innerhalb eines Netzwerks anzusprechen.
 
 2 Byte groß
 
