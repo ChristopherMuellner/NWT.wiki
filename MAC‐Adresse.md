@@ -3,11 +3,9 @@ Sie ist hexadezimal, 6 bytes, befindet sich im 2. Layer (Data Link Layer (Sicher
 
 Sie ist in zwei Hauptteile unterteilt:
 
-**Organizationally Unique Identifier (OUI):** = die ersten 3 byte wird vom IEEE (Institute of Electrical and Electronics Engineers) einer bestimmten Organisation oder Herstellerfirma zugeordnet wird. Dieser Teil identifiziert den Hersteller des Netzwerkgeräts.
+**Vendor-ID**... ist die 3 byte große herstellerkennung,
 
-z.B.: 00:1A:2B
-
-**Geräte- bzw. Interface-ID:** die letzten 3 Byte, werden vom Hersteller verwendet um jedes Gerät eindeutig zu kennzeichnen
+**Serial No.** ... Die folgenden 3 Bytes sind herstellerinterne Type- und Seriennummern
 
 **Eine MAC-Adresse kann in verschiedenen Formaten dargestellt werden, z. B.:**
 
