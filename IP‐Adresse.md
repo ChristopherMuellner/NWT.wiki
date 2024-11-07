@@ -4,10 +4,10 @@ Die IP-Adresse befindet sich auf dem Network Layer (dritte Schicht) des OSI-Mode
 
 **Diese 32-Bit-Adresse kann in zwei Hauptteile unterteilt werden:**
 
-**Netzwerkanteil:** Identifiziert das Netzwerk, zu dem die IP-Adresse gehört.
+**Netzwerkanteil:** Identifiziert das Netzwerk, zu dem die IP-Adresse gehört.<br>
 **Hostanteil:** Identifiziert das spezifische Gerät innerhalb dieses Netzwerks.
 
 **private IP-Bereiche:**
-172.16.0.0 – 172.31.255.255.
-10.0.0.0 – 10.255.255.255
-192.168.0.0 – 192.168.255.255
+172.16.0.0 – 172.31.255.255.<br>
+10.0.0.0 – 10.255.255.255<br>
+192.168.0.0 – 192.168.255.255<br>
