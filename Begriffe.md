@@ -1,1 +1,1 @@
-.
+Ethernet: Technologie zum Datenaustausch zwischen vernetzten Rechnern
