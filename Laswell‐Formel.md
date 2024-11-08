@@ -7,6 +7,10 @@ Sender                                                                          
 
 Landa = c / f
 
+c... Lichtgeschwindigkeit m/s
+f... Frequenz Hz
+Landa... Wellenlänge in m
+
 GPS: 
 f = 1,2GHz | Landa = 0,25m
 f = 1,5GHz | Landa = 0,1999m
