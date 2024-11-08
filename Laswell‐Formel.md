@@ -1,9 +1,14 @@
 ```
 Laswell-Formel:
 
-**Wer**      sagt       **was**           in    **welchem Kanal**            zu  **wem**          mit      **welcher Wirkung**
-Kommunikator        Kommunikationsinhalt        Medium zur Datenübertragung      Kommunikant               Kommunikationseffekt
-Sender                                                                           Empfänger
+
+| **Frage**                | **Deutsche Bezeichnung**      | **Alternative/Details**                 |
+|--------------------------|-------------------------------|-----------------------------------------|
+| **Wer**                  | Kommunikator                  | Sender                                  |
+| **sagt was**             | Kommunikationsinhalt         | Nachricht, Botschaft                     |
+| **in welchem Kanal**     | Medium zur Datenübertragung   | Kommunikationskanal                     |
+| **zu wem**               | Kommunikant                   | Empfänger                               |
+| **mit welcher Wirkung**  | Kommunikationseffekt          | Wirkung oder Effekt auf Empfänger       |
 
 Landa = c / f
 
