@@ -12,9 +12,9 @@
 
 Landa = c / f
 
-c... Lichtgeschwindigkeit m/s
-f... Frequenz Hz
-Landa... Wellenlänge in m
+c... Lichtgeschwindigkeit m/s<br>
+f... Frequenz Hz<br>
+Landa... Wellenlänge in m<br>
 
 ```
 GPS: 
