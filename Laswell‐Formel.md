@@ -1,3 +1,4 @@
+```
 Laswell-Formel:
 
 **Wer**      sagt       **was**           in    **welchem Kanal**            zu  **wem**          mit      **welcher Wirkung**
@@ -22,3 +23,4 @@ f = 2,6GHz | Landa = 0,115m
 WLAN:
 f = 2,4GHz | Landa = 0,125m
 f = 5GHz   | Landa = 0,05996m
+```
