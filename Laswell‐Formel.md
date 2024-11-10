@@ -10,11 +10,11 @@
 | **zu wem**               | Kommunikant                   | Empfänger                               |
 | **mit welcher Wirkung**  | Kommunikationseffekt          | Wirkung oder Effekt auf Empfänger       |
 
-Landa = c / f
+λ = c / f
 
 c... Lichtgeschwindigkeit m/s<br>
 f... Frequenz Hz<br>
-Landa... Wellenlänge in m<br>
+λ... Wellenlänge in m<br>
 
 ```
 GPS: 
