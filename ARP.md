@@ -38,3 +38,7 @@ Kurz: **ARP** verbindet IP- und MAC-Adressen, um Geräte in lokalen Netzwerken z
 - **Analyse mit Wireshark**:
   - Netzwerkverkehr eines Rechners aufzeichnen.
   - Fokus auf ARP-Protokollaktivitäten legen, um den Ablauf der Adressauflösung nachzuvollziehen.
+
+
+
+# Übung mit ARP
