@@ -13,3 +13,28 @@
 - **ARP-Spoofing**: Ein Sicherheitsrisiko, bei dem ein Angreifer falsche MAC-Adressen vortäuscht.
 
 Kurz: **ARP** verbindet IP- und MAC-Adressen, um Geräte in lokalen Netzwerken zu identifizieren.
+
+# Laut Buch:
+
+### Zusammenfassung: ARP-Ablauf und Datenpaket-Übertragung im Internet
+
+#### **Theoretische Grundlagen**
+1. **ARP-Funktion**: Das Address Resolution Protocol (ARP) verknüpft IP-Adressen mit MAC-Adressen und speichert diese Zuordnung in einem Cache.
+2. **Adressauflösung**:
+   - **Im selben Subnetz**:
+     - Der ARP-Cache wird überprüft, ob die Ziel-IP bereits einer MAC-Adresse zugeordnet ist.
+     - Falls kein Eintrag vorhanden ist, wird eine ARP-Anfrage (Broadcast) an alle Hosts gesendet.
+     - Der Host mit der passenden IP antwortet per ARP-Reply (Unicast) und teilt seine MAC-Adresse mit.
+     - Beide Seiten speichern die Zuordnung im Cache.
+   - **In einem anderen Subnetz**:
+     - Der Absender nutzt das Standard-Gateway (Router) zur Weiterleitung.
+     - Das Gateway löst ebenfalls MAC-Adressen auf und leitet das Datenpaket weiter.
+3. **Weiterleitung durch das Gateway**:
+   - Überprüfung des IP-Headers, um Routing-Informationen zu erhalten.
+   - Nutzung des ARP-Protokolls, um entweder die MAC-Adresse des Zielhosts oder eines weiteren Gateways zu ermitteln.
+   - Dieser Vorgang wiederholt sich, bis das Ziel erreicht ist oder das TTL-Feld (Time to Live) abläuft.
+
+#### **Praktische Aufgabenstellung**
+- **Analyse mit Wireshark**:
+  - Netzwerkverkehr eines Rechners aufzeichnen.
+  - Fokus auf ARP-Protokollaktivitäten legen, um den Ablauf der Adressauflösung nachzuvollziehen.
