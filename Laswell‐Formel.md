@@ -5,9 +5,9 @@
 | **Frage**                | **Deutsche Bezeichnung**      | **Alternative/Details**                 |
 |--------------------------|-------------------------------|-----------------------------------------|
 | **Wer**                  | Kommunikator                  | Sender                                  |
-| **sagt was**             | Kommunikationsinhalt         | Nachricht, Botschaft                     |
-| **in welchem Kanal**     | Medium zur Datenübertragung   | Kommunikationskanal                     |
+| **sagt was**             | Kommunikationsinhalt          | Nachricht, Botschaft                    |
 | **zu wem**               | Kommunikant                   | Empfänger                               |
+| **in welchem Kanal**     | Inhalt                        |                                         |
 | **mit welcher Wirkung**  | Kommunikationseffekt          | Wirkung oder Effekt auf Empfänger       |
 
 λ = c / f
